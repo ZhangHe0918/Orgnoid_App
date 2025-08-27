@@ -1,0 +1,54 @@
+{
+  "name": "类器官分析系统",
+  "short_name": "类器官分析",
+  "description": "智能类器官图像分析应用",
+  "start_url": "/mobile.html",
+  "display": "standalone",
+  "display_override": ["window-controls-overlay", "standalone"],
+  "background_color": "#ffffff",
+  "theme_color": "#667eea",
+  "orientation": "portrait",
+  "prefer_related_applications": false,
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png", 
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "categories": ["medical", "productivity", "science"],
+  "lang": "zh-CN",
+  "scope": "/",
+  "shortcuts": [
+    {
+      "name": "明场分析",
+      "short_name": "明场",
+      "description": "明场成像分析",
+      "url": "/mobile.html?type=brightfield",
+      "icons": [
+        {
+          "src": "icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "荧光分析", 
+      "short_name": "荧光",
+      "description": "荧光成像分析",
+      "url": "/mobile.html?type=fluorescence",
+      "icons": [
+        {
+          "src": "icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    }
+  ]
+}
